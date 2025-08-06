@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ping Pong Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <button id="soundToggle" class="sound-toggle">🔊 Sound On</button>
+
+  <h1>  Quick Pong</h1>
+
+  <div id="canvas-wrapper">
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+  </div>
+
+  <div id="controls">
+    <label for="difficultySelect">Difficulty:</label>
+    <select id="difficultySelect">
+      <option value="easy">Easy</option>
+      <option value="medium" selected>Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+  </div>
+
+  <div id="pauseMenu">
+    <button id="resumeBtn">Resume</button>
+    <button id="restartBtn">Restart</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
